@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://pace1337.github.io/sitemap.xml
 Sitemap: https://pace1337.github.io/MrBeast-Discord-Scam-Remover/sitemap.xml
